@@ -14,7 +14,7 @@ pytest-cov==2.8.1
 pydocstyle==2.0.0
 
 # Test requirements
-pytest==5.3.1 ; python_version >= '3.6'
+pytest==9.0.3 ; python_version >= '3.6'
 pytest==4.6.7 ; python_version <= '2.7'
 py==1.5.3
 pygments==2.1.3
